@@ -238,6 +238,29 @@ _saveServer = {
         };
     };
 
+    if (["ALiVE_mil_minefields"] call ALiVE_fnc_isModuleAvailable) then {
+
+        private ["_result","_messages"];
+
+        if!(isNil "_admin") then {
+            [["updateList","ALiVE Minefields - Saving Data"],"ALIVE_fnc_mainTablet",_admin,false,false] spawn BIS_fnc_MP;
+        };
+
+        ["ALiVE Exit - Server Save Minefields State"] call ALIVE_fnc_dump;
+
+        _result = [] call ALiVE_fnc_minefieldsSaveData;
+
+        if(!(isNil "_admin") && !(isNil "_result")) then {
+            _messages = _result select 1;
+            if(count _messages > 0) then {
+                reverse _messages;
+                {
+                    [["updateList",_x],"ALIVE_fnc_mainTablet",_admin,false,false] spawn BIS_fnc_MP;
+                } forEach _messages;
+            };
+        };
+    };
+
     if (["ALiVE_mil_cqb"] call ALiVE_fnc_isModuleAvailable) then {
 
         private ["_results","_result","_messages"];
