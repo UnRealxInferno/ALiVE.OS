@@ -110,6 +110,11 @@ ALiVE_SYS_DATA_PNS_AUTOSAVE = _interval spawn {
 				[] call ALiVE_fnc_IEDSaveData;
 			};
 
+			if (["ALiVE_mil_minefields"] call ALiVE_fnc_isModuleAvailable) then {
+				["SYS DATA PNS Autosave - Server Save Minefields State"] call ALIVE_fnc_dump;
+				[] call ALiVE_fnc_minefieldsSaveData;
+			};
+
 			if (["ALiVE_mil_cqb"] call ALiVE_fnc_isModuleAvailable) then {
 			    ["SYS DATA PNS Autosave - Server Save CQB State"] call ALiVE_fnc_dump;
 			    [] call ALiVE_fnc_CQBSaveData;

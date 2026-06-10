@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="ALiVE">
+    <Package name="mil_minefields">
+        <Key ID="STR_ALIVE_MINEFIELDS">
+            <English>Dynamic Minefields</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_COMMENT">
+            <English>Dynamically places minefields across the map. Mines are virtualized until players approach and sync with the Virtual AI Commander. Requires ALiVE Required module.</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_USAGE">
+            <English>Place module, set side ownership, mine classnames, placement weights and count. Optionally sync with OPCOM. Persistence requires ALiVE Data module.</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_DEBUG">
+            <English>Debug</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_DEBUG_TT">
+            <English>Show minefield ellipse markers on the map.</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_PERSISTENCE">
+            <English>Persistence</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_PERSISTENCE_TT">
+            <English>Save minefield state (including detonated mines) to the ALiVE database. Requires ALiVE Data module.</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_TAOR">
+            <English>Territory of Operations</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_TAOR_TT">
+            <English>Comma-separated marker names defining where minefields may be placed. Leave empty for entire map.</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_BLACKLIST">
+            <English>Blacklist</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_BLACKLIST_TT">
+            <English>Comma-separated marker names defining areas where minefields must NOT be placed.</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_SIDE">
+            <English>Owning Side</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_SIDE_TT">
+            <English>The side that placed these minefields. Virtual profiles of this side are exempt from mine attrition (assumed to know safe lanes).</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_VATTRITION">
+            <English>Virtual Attrition</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_VATTRITION_TT">
+            <English>When enabled, virtual (unspawned) AI profiles from enemy/neutral sides that move through minefields will take casualties.</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_COUNT">
+            <English>Minefield Count</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_COUNT_TT">
+            <English>Number of minefields to place on the map.</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_RADIUS">
+            <English>Minefield Radius (m)</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_RADIUS_TT">
+            <English>Radius in metres of each minefield.</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_DENSITY">
+            <English>Mine Density</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_DENSITY_TT">
+            <English>Number of mines per minefield.</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_CLASSES">
+            <English>Mine Classnames</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_CLASSES_TT">
+            <English>Comma-separated classnames of mine types to place. One is chosen at random per mine position. Default: ATMine,APERSMine,APERSBoundingMine</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_P_ROADS">
+            <English>Road Weight</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_P_ROADS_TT">
+            <English>Relative weight for placing minefields on or beside roads. Set to 0 to disable road placement. Does not need to sum to 100 with other weights.</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_P_URBAN">
+            <English>Urban Weight</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_P_URBAN_TT">
+            <English>Relative weight for placing minefields at urban/settlement perimeters. Set to 0 to disable urban placement.</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_P_RURAL">
+            <English>Rural Weight</English>
+        </Key>
+        <Key ID="STR_ALIVE_MINEFIELDS_P_RURAL_TT">
+            <English>Relative weight for placing minefields in open rural terrain away from roads and settlements. Set to 0 to disable rural placement.</English>
+        </Key>
+    </Package>
+</Project>
